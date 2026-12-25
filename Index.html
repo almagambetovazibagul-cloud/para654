@@ -1,0 +1,775 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#071950">
+<title>Новогодний турнир по дробям · 5 класс (QR)</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><text x='0' y='52' font-size='55'>❄️</text></svg>">
+<script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=Zv-L6ai2mqrY9HbHwe7NgS5X928Ai_QktgHukm0fDuP-NnJYHAWXV1Pou40yD76OoGJRJjh5Mvk55NXwehWIjb5F2KO_mLBRLxFHlvj-biN6L8WVB9C__7mutobEckyozGvuQGzdL7RooMiL92pJye0CznWaf2XRb4_7FMy3RmyE0E2T2yAVbnwL_bXolBjkzq2xv0aw0_BA6alpbjE0jwAvbRHBn5W4MLanHtTZb7XCv-7Wpz0VuDY1Cps9tTWesaZ0l5DrOgT2hTcLUppOJDqGOd4DOUjsk1XIhM5C2gYlTbXgDl3AQ1NgRn0iDo8_51MCOsBBQl1M5NfXKLoLmg" charset="UTF-8"></script><link rel="stylesheet" crossorigin="anonymous" href="https://gc.kis.v2.scr.kaspersky-labs.com/E3E8934C-235A-4B0E-825A-35A08381A191/abn/main.css?attr=aHR0cHM6Ly9jb250cmlidXRpb24udXNlcmNvbnRlbnQuZ29vZ2xlLmNvbS9kb3dubG9hZD9jPUNneGlZWEprWDNOMGIzSmhaMlVTVUJJTmNtVnpjRzl1YzJWZlpHRjBZUm9fQ2pBM09HWXhaakJtTUdOaU5HTmlZVEk0TURBd05qWXpObVUzTmpjeVpETTRZekF6TnpNeU56QTROMkV3Wm1ZMFptSVNDeElIRUlpRV9PVE5HeGdCJmZpbGVuYW1lPW5vdm9nb2RuaXlfdHVybmlyX3FyLmh0bWwmb3BpPTEwMzEzNTA1MA"/><style>
+  :root {
+    --bg: #071950;
+    --bg2: #0b256d;
+    --card: #103185;
+    --accent: #ffd166;
+    --accent2: #06d6a0;
+    --danger: #ef476f;
+    --text: #f8f9fa;
+    --muted: #b8c9f0;
+    --border: rgba(255, 255, 255, 0.16);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: radial-gradient(circle at top, #13399a 0%, var(--bg) 65%);
+    color: var(--text);
+    min-height: 100vh;
+    padding: 12px;
+    line-height: 1.4;
+  }
+  .container {
+    max-width: 960px;
+    margin: 0 auto;
+  }
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 16px;
+    background: rgba(11, 37, 109, 0.85);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+  }
+  h1 {
+    font-size: clamp(1.1rem, 3vw, 1.5rem);
+    color: var(--accent);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .btn {
+    border: none;
+    border-radius: 12px;
+    padding: 10px 16px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.1s, opacity 0.2s;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+  }
+  .btn:active { transform: scale(0.97); }
+  .btn-primary { background: var(--accent); color: #071950; }
+  .btn-success { background: var(--accent2); color: #052e23; }
+  .btn-danger { background: var(--danger); color: #fff; }
+  .btn-ghost { background: rgba(255,255,255,0.12); color: #fff; border: 1px solid var(--border); }
+  .btn-sm { padding: 7px 12px; font-size: 0.9rem; border-radius: 10px; }
+
+  .card {
+    background: rgba(16, 49, 133, 0.92);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.28);
+    margin-bottom: 16px;
+  }
+  .hidden { display: none !important; }
+
+  .input-group {
+    margin-bottom: 14px;
+  }
+  label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: var(--muted);
+  }
+  input[type="text"], input[type="password"], input[type="url"], textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    background: rgba(7, 25, 80, 0.8);
+    color: #fff;
+    font-size: 1rem;
+    outline: none;
+  }
+  input:focus, textarea:focus { border-color: var(--accent); }
+
+  /* Horizontal Fractions */
+  .frac {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    vertical-align: middle;
+    margin: 0 4px;
+    font-weight: 700;
+    line-height: 1.05;
+  }
+  .frac .num {
+    border-bottom: 2px solid currentColor;
+    padding: 0 5px 2px;
+    min-width: 18px;
+    text-align: center;
+  }
+  .frac .den {
+    padding: 2px 5px 0;
+    min-width: 18px;
+    text-align: center;
+  }
+  .mixed {
+    display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    margin: 0 4px;
+    font-weight: 700;
+  }
+  .mixed .whole { font-size: 1.15em; margin-right: 2px; }
+
+  /* Jeopardy Board */
+  .stats-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 14px;
+    background: rgba(7, 25, 80, 0.65);
+    padding: 10px 14px;
+    border-radius: 12px;
+    font-weight: 700;
+  }
+  .stats-bar span strong { color: var(--accent); }
+  .board {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+  }
+  @media (max-width: 680px) {
+    .board { grid-template-columns: repeat(2, 1fr); }
+  }
+  .cat-col {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .cat-title {
+    background: #0a205c;
+    border: 1px solid var(--accent);
+    color: var(--accent);
+    padding: 10px 6px;
+    text-align: center;
+    border-radius: 12px;
+    font-weight: 800;
+    font-size: 0.92rem;
+    min-height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .tile {
+    background: linear-gradient(145deg, #1b49bd, #103185);
+    border: 2px solid rgba(255, 209, 102, 0.45);
+    color: var(--accent);
+    font-size: 1.4rem;
+    font-weight: 900;
+    padding: 18px 8px;
+    border-radius: 14px;
+    cursor: pointer;
+    text-align: center;
+    transition: transform 0.12s, background 0.2s;
+  }
+  .tile:hover:not(:disabled) { transform: translateY(-2px); border-color: var(--accent); }
+  .tile:disabled { cursor: default; opacity: 0.8; }
+  .tile.correct { background: #0d6e55; border-color: var(--accent2); color: #fff; }
+  .tile.wrong { background: #8f223d; border-color: var(--danger); color: #fff; }
+
+  /* Question Modal */
+  .q-box {
+    text-align: center;
+  }
+  .q-meta {
+    color: var(--accent);
+    font-weight: 700;
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+  }
+  .q-text {
+    font-size: clamp(1.15rem, 3.2vw, 1.45rem);
+    margin: 14px 0 22px;
+    line-height: 1.6;
+  }
+  .options {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+  @media (max-width: 500px) {
+    .options { grid-template-columns: 1fr; }
+  }
+  .opt-btn {
+    background: rgba(7, 25, 80, 0.85);
+    border: 2px solid var(--border);
+    color: #fff;
+    padding: 14px 12px;
+    border-radius: 14px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    cursor: pointer;
+    min-height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .opt-btn:hover:not(:disabled) { border-color: var(--accent); background: rgba(255,209,102,0.12); }
+  .opt-btn.right { background: #0d6e55; border-color: var(--accent2); }
+  .opt-btn.bad { background: #8f223d; border-color: var(--danger); }
+
+  .feedback {
+    margin-top: 16px;
+    padding: 12px;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 1.05rem;
+  }
+  .feedback.ok { background: rgba(6, 214, 160, 0.2); border: 1px solid var(--accent2); color: #8af7da; }
+  .feedback.err { background: rgba(239, 71, 111, 0.2); border: 1px solid var(--danger); color: #ffb3c4; }
+
+  /* Result & Teacher */
+  .code-box {
+    background: #041036;
+    border: 2px dashed var(--accent);
+    padding: 14px;
+    border-radius: 12px;
+    font-family: monospace;
+    font-size: 1.05rem;
+    word-break: break-all;
+    margin: 12px 0;
+    color: var(--accent);
+  }
+  .qr-wrap {
+    text-align: center;
+    background: #fff;
+    padding: 14px;
+    border-radius: 14px;
+    display: inline-block;
+    margin: 10px auto;
+  }
+  .qr-wrap img { display: block; width: 200px; height: 200px; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+    font-size: 0.95rem;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 10px 8px;
+    text-align: left;
+  }
+  th { background: rgba(7, 25, 80, 0.9); color: var(--accent); }
+  tr:nth-child(even) { background: rgba(255,255,255,0.04); }
+  .table-wrap { overflow-x: auto; }
+  .hint { font-size: 0.88rem; color: var(--muted); margin-top: 6px; }
+  .flex-row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>❄️ Новогодний турнир по дробям · 5 класс</h1>
+    <div class="flex-row">
+      <button id="btnStudentMode" class="btn btn-ghost btn-sm hidden">🎮 К игре</button>
+      <button id="btnTeacherMode" class="btn btn-primary btn-sm">👩‍🏫 Учителю (QR и результаты)</button>
+    </div>
+  </header>
+
+  <!-- SCREEN 1: STUDENT LOGIN -->
+  <section id="screenLogin" class="card">
+    <h2 style="color:var(--accent);margin-bottom:10px;">Добро пожаловать на турнир! 🎄</h2>
+    <p style="margin-bottom:16px;color:var(--muted);">Введите фамилию, имя и класс. Выберите все 12 карточек и получите итоговый балл.</p>
+    <div class="input-group">
+      <label for="stName">Фамилия и имя ученика</label>
+      <input id="stName" type="text" placeholder="Например: Сеилханов Адиль" autocomplete="off">
+    </div>
+    <div class="input-group">
+      <label for="stClass">Класс</label>
+      <input id="stClass" type="text" placeholder="Например: 5 А" value="5 " autocomplete="off">
+    </div>
+    <button id="btnStart" class="btn btn-success" style="width:100%;font-size:1.15rem;padding:14px;">🚀 Начать турнир</button>
+  </section>
+
+  <!-- SCREEN 2: GAME BOARD -->
+  <section id="screenBoard" class="hidden">
+    <div class="stats-bar">
+      <span>👤 <strong id="hudName"></strong></span>
+      <span>⭐ Баллы: <strong id="hudScore">0</strong></span>
+      <span>✅ Выполнено: <strong id="hudDone">0/12</strong></span>
+      <span>⏱ <strong id="hudTime">00:00</strong></span>
+    </div>
+    <div class="card" style="padding:14px;">
+      <div id="board" class="board"></div>
+    </div>
+    <div style="text-align:center;">
+      <button id="btnFinishEarly" class="btn btn-primary">🏁 Завершить и отправить результат</button>
+    </div>
+  </section>
+
+  <!-- SCREEN 3: QUESTION VIEW -->
+  <section id="screenQuestion" class="card q-box hidden">
+    <div class="q-meta" id="qMeta"></div>
+    <div class="q-text" id="qText"></div>
+    <div class="options" id="qOptions"></div>
+    <div id="qFeedback" class="feedback hidden"></div>
+    <div style="margin-top:18px;">
+      <button id="btnBackBoard" class="btn btn-primary hidden">⬅ Вернуться к табло</button>
+    </div>
+  </section>
+
+  <!-- SCREEN 4: RESULT -->
+  <section id="screenResult" class="card hidden" style="text-align:center;">
+    <h2 style="color:var(--accent);font-size:1.6rem;">🎉 Турнир завершён!</h2>
+    <p id="resSummary" style="font-size:1.15rem;margin:12px 0;"></p>
+    <p style="color:var(--muted);">Покажите учителю этот экран или отправьте код результата:</p>
+    <div class="code-box" id="resCode"></div>
+    <div id="syncStatus" class="hint" style="margin-bottom:12px;"></div>
+    <div class="flex-row" style="justify-content:center;margin-top:10px;">
+      <button id="btnCopyCode" class="btn btn-primary">📋 Скопировать код</button>
+      <a id="btnWhatsApp" class="btn btn-success" href="#" target="_blank" style="text-decoration:none;">💬 Отправить в WhatsApp</a>
+      <button id="btnRestart" class="btn btn-ghost">🔄 Пройти заново</button>
+    </div>
+  </section>
+
+  <!-- SCREEN 5: TEACHER PANEL -->
+  <section id="screenTeacher" class="hidden">
+    <div id="teacherLock" class="card" style="max-width:420px;margin:20px auto;text-align:center;">
+      <h3 style="color:var(--accent);margin-bottom:12px;">🔒 Вход для учителя</h3>
+      <input id="teacherPin" type="password" placeholder="PIN-код (по умолчанию: 2026)" style="text-align:center;margin-bottom:12px;">
+      <button id="btnUnlockTeacher" class="btn btn-primary" style="width:100%;">Войти</button>
+      <p id="pinError" class="hint" style="color:var(--danger);"></p>
+    </div>
+
+    <div id="teacherDashboard" class="hidden">
+      <div class="card" style="text-align:center;">
+        <h2 style="color:var(--accent);margin-bottom:8px;">📱 QR-код для входа учеников</h2>
+        <p class="hint" style="margin-bottom:10px;">Разместите этот файл в интернете (Netlify / GitHub Pages) — тогда ссылка ниже будет рабочей для всех телефонов.</p>
+        <div class="qr-wrap">
+          <img id="qrImg" alt="QR-код турнира">
+        </div>
+        <div class="code-box" id="shareUrlBox" style="font-size:0.85rem;"></div>
+        <button id="btnCopyUrl" class="btn btn-primary btn-sm">📋 Скопировать ссылку</button>
+      </div>
+
+      <div class="card">
+        <h3 style="color:var(--accent);margin-bottom:8px;">📥 Сбор результатов от учеников</h3>
+        <p class="hint" style="margin-bottom:10px;">
+          Вставьте сюда коды результатов, которые прислали ученики (каждый с новой строки), и нажмите «Добавить в таблицу».
+        </p>
+        <textarea id="importCodes" rows="3" placeholder="Пример: Сеилханов Адиль|5А|2100|11/12|03:15"></textarea>
+        <div class="flex-row" style="margin-top:10px;">
+          <button id="btnImport" class="btn btn-success btn-sm">➕ Добавить в таблицу</button>
+          <button id="btnExportCsv" class="btn btn-primary btn-sm">⬇ Скачать CSV (Excel)</button>
+          <button id="btnClearResults" class="btn btn-danger btn-sm">🗑 Очистить</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Ученик</th>
+                <th>Класс</th>
+                <th>Баллы</th>
+                <th>Верно</th>
+                <th>Время</th>
+                <th>Дата</th>
+              </tr>
+            </thead>
+            <tbody id="resultsTbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 style="color:var(--accent);margin-bottom:8px;">☁️ Автоматическая отправка в Google Таблицу (по желанию)</h3>
+        <p class="hint" style="margin-bottom:8px;">
+          Если вы хотите, чтобы результаты падали к вам автоматически прямо с телефонов учеников, вставьте URL веб-приложения Google Apps Script:
+        </p>
+        <input id="sheetWebhook" type="url" placeholder="https://script.google.com/macros/s/.../exec">
+        <button id="btnSaveWebhook" class="btn btn-ghost btn-sm" style="margin-top:8px;">💾 Сохранить URL</button>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script>
+const frac = (n, d) => `<span class="frac"><span class="num">${n}</span><span class="den">${d}</span></span>`;
+const mixed = (w, n, d) => `<span class="mixed"><span class="whole">${w}</span>${frac(n, d)}</span>`;
+
+const QUESTIONS = [
+  // Сравнение дробей
+  {
+    id: 0, cat: "Сравнение дробей", pts: 100,
+    q: `Какая дробь больше: ${frac(3,8)} или ${frac(5,8)}?`,
+    opts: [frac(3,8), frac(5,8), "Они равны", frac(1,8)],
+    ans: 1
+  },
+  {
+    id: 1, cat: "Сравнение дробей", pts: 200,
+    q: `Какая дробь больше: ${frac(4,7)} или ${frac(4,9)}?`,
+    opts: [frac(4,9), frac(4,7), "Они равны", frac(4,16)],
+    ans: 1
+  },
+  {
+    id: 2, cat: "Сравнение дробей", pts: 300,
+    q: `Сравните числа: ${mixed(2,3,5)} и ${frac(14,5)}. Какое меньше?`,
+    opts: [mixed(2,3,5), frac(14,5), "Они равны", "Нельзя сравнить"],
+    ans: 0
+  },
+  // Сложение и вычитание
+  {
+    id: 3, cat: "Сложение и вычитание", pts: 100,
+    q: `Вычислите: ${frac(2,9)} + ${frac(5,9)}`,
+    opts: [frac(7,18), frac(7,9), frac(3,9), frac(10,9)],
+    ans: 1
+  },
+  {
+    id: 4, cat: "Сложение и вычитание", pts: 200,
+    q: `Вычислите: 1 − ${frac(4,11)}`,
+    opts: [frac(7,11), frac(6,11), frac(4,11), frac(5,11)],
+    ans: 0
+  },
+  {
+    id: 5, cat: "Сложение и вычитание", pts: 300,
+    q: `Вычислите: ${mixed(3,5,12)} − ${mixed(1,7,12)}`,
+    opts: [mixed(2,2,12), mixed(1,10,12), mixed(2,10,12), mixed(1,8,12)],
+    ans: 1
+  },
+  // Смешанные числа
+  {
+    id: 6, cat: "Смешанные числа", pts: 100,
+    q: `Переведите в смешанное число: ${frac(11,4)}`,
+    opts: [mixed(2,3,4), mixed(3,1,4), mixed(2,1,4), mixed(1,7,4)],
+    ans: 0
+  },
+  {
+    id: 7, cat: "Смешанные числа", pts: 200,
+    q: `Переведите в неправильную дробь: ${mixed(3,2,5)}`,
+    opts: [frac(15,5), frac(17,5), frac(13,5), frac(11,5)],
+    ans: 1
+  },
+  {
+    id: 8, cat: "Смешанные числа", pts: 300,
+    q: `Найдите целую часть дроби ${frac(29,6)}:`,
+    opts: ["3", "4", "5", "6"],
+    ans: 1
+  },
+  // Новогодние задачи
+  {
+    id: 9, cat: "Новогодние задачи", pts: 100,
+    q: `В подарке 20 конфет. ${frac(1,4)} всех конфет — шоколадные. Сколько шоколадных конфет?`,
+    opts: ["4", "5", "10", "15"],
+    ans: 1
+  },
+  {
+    id: 10, cat: "Новогодние задачи", pts: 200,
+    q: `Снегурочка украсила ёлку. ${frac(3,5)} игрушек — шары, остальные — звёзды. Какую часть составляют звёзды?`,
+    opts: [frac(2,5), frac(1,5), frac(4,5), frac(3,5)],
+    ans: 0
+  },
+  {
+    id: 11, cat: "Новогодние задачи", pts: 300,
+    q: `Длина гирлянды 24 м. ${frac(5,6)} гирлянды уже повесили. Сколько метров осталось повесить?`,
+    opts: ["20 м", "6 м", "4 м", "5 м"],
+    ans: 2
+  }
+];
+
+const CATEGORIES = ["Сравнение дробей", "Сложение и вычитание", "Смешанные числа", "Новогодние задачи"];
+const STORAGE_KEY = "ny_fractions_results_v1";
+const WEBHOOK_KEY = "ny_fractions_webhook_v1";
+const TEACHER_PIN = "2026";
+
+let state = {
+  name: "",
+  cls: "",
+  score: 0,
+  answered: {}, // id -> {correct, pts}
+  startTime: 0,
+  timerId: null,
+  elapsed: "00:00"
+};
+
+const $ = id => document.getElementById(id);
+
+function showScreen(id) {
+  ["screenLogin", "screenBoard", "screenQuestion", "screenResult", "screenTeacher"].forEach(s => {
+    $(s).classList.toggle("hidden", s !== id);
+  });
+  const isTeacher = id === "screenTeacher";
+  $("btnTeacherMode").classList.toggle("hidden", isTeacher);
+  $("btnStudentMode").classList.toggle("hidden", !isTeacher);
+}
+
+function formatTime(sec) {
+  const m = String(Math.floor(sec / 60)).padStart(2, "0");
+  const s = String(sec % 60).padStart(2, "0");
+  return `${m}:${s}`;
+}
+
+function startTimer() {
+  clearInterval(state.timerId);
+  state.startTime = Date.now();
+  state.timerId = setInterval(() => {
+    const sec = Math.floor((Date.now() - state.startTime) / 1000);
+    state.elapsed = formatTime(sec);
+    $("hudTime").textContent = state.elapsed;
+  }, 1000);
+}
+
+function renderBoard() {
+  const board = $("board");
+  board.innerHTML = "";
+  CATEGORIES.forEach(cat => {
+    const col = document.createElement("div");
+    col.className = "cat-col";
+    const title = document.createElement("div");
+    title.className = "cat-title";
+    title.textContent = cat;
+    col.appendChild(title);
+    QUESTIONS.filter(q => q.cat === cat).forEach(q => {
+      const btn = document.createElement("button");
+      btn.className = "tile";
+      const info = state.answered[q.id];
+      if (info) {
+        btn.disabled = true;
+        btn.classList.add(info.correct ? "correct" : "wrong");
+        btn.textContent = info.correct ? `✅ ${q.pts}` : `✖ 0`;
+      } else {
+        btn.textContent = q.pts;
+        btn.onclick = () => openQuestion(q);
+      }
+      col.appendChild(btn);
+    });
+    board.appendChild(col);
+  });
+  const doneCount = Object.keys(state.answered).length;
+  $("hudName").textContent = `${state.name} (${state.cls})`;
+  $("hudScore").textContent = state.score;
+  $("hudDone").textContent = `${doneCount}/${QUESTIONS.length}`;
+}
+
+function openQuestion(q) {
+  showScreen("screenQuestion");
+  $("qMeta").textContent = `${q.cat} · ${q.pts} баллов`;
+  $("qText").innerHTML = q.q;
+  $("qFeedback").className = "feedback hidden";
+  $("btnBackBoard").classList.add("hidden");
+  const opts = $("qOptions");
+  opts.innerHTML = "";
+  q.opts.forEach((optHtml, idx) => {
+    const b = document.createElement("button");
+    b.className = "opt-btn";
+    b.innerHTML = optHtml;
+    b.onclick = () => handleAnswer(q, idx, b);
+    opts.appendChild(b);
+  });
+}
+
+function handleAnswer(q, idx, clickedBtn) {
+  const buttons = $("qOptions").querySelectorAll(".opt-btn");
+  buttons.forEach(b => b.disabled = true);
+  const ok = idx === q.ans;
+  buttons[q.ans].classList.add("right");
+  if (!ok) clickedBtn.classList.add("bad");
+  state.answered[q.id] = { correct: ok, pts: ok ? q.pts : 0 };
+  if (ok) state.score += q.pts;
+
+  const fb = $("qFeedback");
+  fb.classList.remove("hidden");
+  if (ok) {
+    fb.className = "feedback ok";
+    fb.textContent = `Верно! +${q.pts} баллов 🎉`;
+  } else {
+    fb.className = "feedback err";
+    fb.textContent = `Неверно. Правильный ответ выделен зелёным.`;
+  }
+  const doneCount = Object.keys(state.answered).length;
+  const backBtn = $("btnBackBoard");
+  backBtn.classList.remove("hidden");
+  backBtn.textContent = doneCount === QUESTIONS.length ? "🏁 Показать результат" : "⬅ Вернуться к табло";
+  backBtn.onclick = () => {
+    if (doneCount === QUESTIONS.length) finishGame();
+    else {
+      renderBoard();
+      showScreen("screenBoard");
+    }
+  };
+}
+
+function getResults() {
+  try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]"); }
+  catch { return []; }
+}
+function saveResults(arr) {
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(arr));
+}
+
+function finishGame() {
+  clearInterval(state.timerId);
+  const correctCount = Object.values(state.answered).filter(x => x.correct).length;
+  const dateStr = new Date().toLocaleDateString("ru-RU");
+  const record = {
+    name: state.name,
+    cls: state.cls,
+    score: state.score,
+    correct: `${correctCount}/${QUESTIONS.length}`,
+    time: state.elapsed,
+    date: dateStr
+  };
+  const all = getResults();
+  all.push(record);
+  saveResults(all);
+
+  const code = `${record.name}|${record.cls}|${record.score}|${record.correct}|${record.time}`;
+  $("resSummary").innerHTML = `<strong>${record.name} (${record.cls})</strong><br>Баллы: <strong style="color:var(--accent)">${record.score}</strong> · Верно: <strong>${record.correct}</strong> · Время: <strong>${record.time}</strong>`;
+  $("resCode").textContent = code;
+  $("btnWhatsApp").href = `https://wa.me/?text=${encodeURIComponent("Результат турнира по дробям:\n" + code)}`;
+
+  const webhook = localStorage.getItem(WEBHOOK_KEY) || "";
+  if (webhook) {
+    $("syncStatus").textContent = "⏳ Отправка результата учителю...";
+    fetch(webhook, {
+      method: "POST",
+      mode: "no-cors",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(record)
+    }).then(() => {
+      $("syncStatus").textContent = "✅ Результат отправлен в таблицу учителя!";
+    }).catch(() => {
+      $("syncStatus").textContent = "⚠️ Не удалось отправить автоматически — отправьте код выше.";
+    });
+  } else {
+    $("syncStatus").textContent = "Результат сохранён локально. Нажмите «Скопировать код» или отправьте в WhatsApp учителю.";
+  }
+  showScreen("screenResult");
+}
+
+function renderTeacherTable() {
+  const tbody = $("resultsTbody");
+  const all = getResults();
+  tbody.innerHTML = "";
+  if (!all.length) {
+    tbody.innerHTML = `<tr><td colspan="7" style="text-align:center;color:var(--muted);">Пока нет результатов</td></tr>`;
+    return;
+  }
+  all.forEach((r, i) => {
+    const tr = document.createElement("tr");
+    tr.innerHTML = `<td>${i + 1}</td><td>${r.name}</td><td>${r.cls}</td><td><strong>${r.score}</strong></td><td>${r.correct}</td><td>${r.time}</td><td>${r.date || ""}</td>`;
+    tbody.appendChild(tr);
+  });
+}
+
+function openTeacherDashboard() {
+  $("teacherLock").classList.add("hidden");
+  $("teacherDashboard").classList.remove("hidden");
+  const url = window.location.href.split("?")[0];
+  $("shareUrlBox").textContent = url;
+  $("qrImg").src = `https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=${encodeURIComponent(url)}`;
+  $("sheetWebhook").value = localStorage.getItem(WEBHOOK_KEY) || "";
+  renderTeacherTable();
+}
+
+// Events
+$("btnStart").onclick = () => {
+  const name = $("stName").value.trim();
+  const cls = $("stClass").value.trim() || "5 класс";
+  if (!name) { alert("Пожалуйста, введите фамилию и имя!"); return; }
+  state = { name, cls, score: 0, answered: {}, startTime: 0, timerId: null, elapsed: "00:00" };
+  renderBoard();
+  startTimer();
+  showScreen("screenBoard");
+};
+
+$("btnFinishEarly").onclick = finishGame;
+$("btnRestart").onclick = () => showScreen("screenLogin");
+
+$("btnCopyCode").onclick = () => {
+  navigator.clipboard.writeText($("resCode").textContent).then(() => {
+    $("btnCopyCode").textContent = "✅ Скопировано!";
+    setTimeout(() => $("btnCopyCode").textContent = "📋 Скопировать код", 1500);
+  });
+};
+
+$("btnTeacherMode").onclick = () => showScreen("screenTeacher");
+$("btnStudentMode").onclick = () => showScreen("screenLogin");
+
+$("btnUnlockTeacher").onclick = () => {
+  if ($("teacherPin").value.trim() === TEACHER_PIN) {
+    $("pinError").textContent = "";
+    openTeacherDashboard();
+  } else {
+    $("pinError").textContent = "Неверный PIN-код (по умолчанию 2026)";
+  }
+};
+
+$("btnCopyUrl").onclick = () => {
+  navigator.clipboard.writeText($("shareUrlBox").textContent).then(() => {
+    $("btnCopyUrl").textContent = "✅ Ссылка скопирована";
+    setTimeout(() => $("btnCopyUrl").textContent = "📋 Скопировать ссылку", 1500);
+  });
+};
+
+$("btnImport").onclick = () => {
+  const lines = $("importCodes").value.split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+  if (!lines.length) return;
+  const all = getResults();
+  const today = new Date().toLocaleDateString("ru-RU");
+  lines.forEach(line => {
+    const parts = line.split("|");
+    if (parts.length >= 4) {
+      all.push({
+        name: parts[0].trim(),
+        cls: parts[1].trim(),
+        score: Number(parts[2]) || 0,
+        correct: parts[3].trim(),
+        time: (parts[4] || "-").trim(),
+        date: today
+      });
+    }
+  });
+  saveResults(all);
+  $("importCodes").value = "";
+  renderTeacherTable();
+};
+
+$("btnExportCsv").onclick = () => {
+  const all = getResults();
+  if (!all.length) return;
+  const header = "Ученик;Класс;Баллы;Верно;Время;Дата\n";
+  const rows = all.map(r => `${r.name};${r.cls};${r.score};${r.correct};${r.time};${r.date || ""}`).join("\n");
+  const blob = new Blob(["\uFEFF" + header + rows], { type: "text/csv;charset=utf-8;" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "rezultaty_turnira_drobi.csv";
+  a.click();
+};
+
+$("btnClearResults").onclick = () => {
+  if (confirm("Удалить все результаты из таблицы?")) {
+    saveResults([]);
+    renderTeacherTable();
+  }
+};
+
+$("btnSaveWebhook").onclick = () => {
+  localStorage.setItem(WEBHOOK_KEY, $("sheetWebhook").value.trim());
+  alert("URL Google Таблицы сохранён!");
+};
+</script>
+</body>
+</html>
